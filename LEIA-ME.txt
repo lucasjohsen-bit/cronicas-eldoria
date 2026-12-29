@@ -1,0 +1,17 @@
+CRÔNICAS DE ELDORIA — PWA 0.3 (preparação para instalação)
+
+ESTA PASTA É O PACOTE DO APLICATIVO WEB INSTALÁVEL.
+Ela ainda precisa ser publicada em uma hospedagem HTTPS para o Chrome oferecer instalação como aplicativo.
+
+Arquivos:
+- index.html: tela do jogo e arte incorporada.
+- manifest.webmanifest: nome, ícone, tela cheia e orientação horizontal.
+- sw.js: cache básico para reabrir a interface após a primeira visita.
+- icons/: ícones do aplicativo.
+
+IMPORTANTE:
+1. Um ZIP aberto localmente (file://) não pode ser instalado como PWA.
+2. Para instalar, os arquivos precisam estar publicados em um endereço HTTPS.
+3. Depois de publicado, abra o endereço no Chrome Android e use "Instalar app" ou "Adicionar à tela inicial".
+4. A instalação PWA não transforma o protótipo em jogo completo: IA, campanha persistente, contas, combate e sincronização ainda serão desenvolvidos.
+5. O bloqueio de orientação horizontal depende do suporte do navegador e do Android.
